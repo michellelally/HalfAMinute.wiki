@@ -6,7 +6,9 @@
 * The words you have to describe can be anything like an animal, celebrity, town or city, food or drink, basically anything you could think would be difficult to describe or guess to give yourself or the rest of the players a challenge.
 
 ## How to play 
+![](https://github.com/michellelally/HalfAMinute/blob/master/Screenshots/Screenshot%20(148).png)
 
-
+On this page, you are simply just displayed the instructions and rules of the game.
+You use the navigation bar to continue to the game by clicking on the 'Start Game' button
 
 
